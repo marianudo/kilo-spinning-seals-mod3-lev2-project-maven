@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Created-By: Maven JAR Plugin 3.3.0
+Build-Jdk-Spec: 25
+Class-Path: lib/commons-lang3-3.12.0.jar lib/javafx-controls-18.0.1.jar 
+ lib/javafx-controls-18.0.1-win.jar lib/javafx-graphics-18.0.1.jar lib/j
+ avafx-graphics-18.0.1-win.jar lib/javafx-base-18.0.1.jar lib/javafx-bas
+ e-18.0.1-win.jar lib/desktop-game-engine-1.0.jar
+Main-Class: org.eclipse.jdt.internal.jarinjarloader.JarRsrcLoader
+Rsrc-Class-Path: ./ lib/
+Rsrc-Main-Class: com.codegym.games.racer.RacerGame
+
